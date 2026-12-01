@@ -17,8 +17,9 @@ im selben Design: Himmel-Verlauf, Glas, Violett. Hier liegt der Code, die Geschi
 <!-- PROJEKTE:START -->
 | | Projekt | Worum es geht |
 |---|---|---|
-| 📦 | **[command-center](https://github.com/slxt47/command-center)** | Linux-Server im Browser verwalten: Docker, VMs, Terminal mit Tabs, Gruppen & Rechte, Angriffs-Radar. Installation mit einer Zeile. – Python · [live](https://commandcenter.slxt.dev) |
 | 📦 | **[agora](https://github.com/slxt47/agora)** | Agora – Videokonferenzen im Browser (Zoom-Alternative), selbst gehostet mit LiveKit, im slxt-Design – Python · [live](https://agora.slxt.dev) |
+| 📦 | **[agora-server](https://github.com/slxt47/agora-server)** | Agora selbst hosten: Installer, Updates und Releases für die Videokonferenz-Plattform Agora (LiveKit, im Browser). Elastic License 2.0. – Shell · [live](https://agora.slxt.org) |
+| 📦 | **[command-center](https://github.com/slxt47/command-center)** | Linux-Server im Browser verwalten: Docker, VMs, Terminal mit Tabs, Gruppen & Rechte, Angriffs-Radar. Installation mit einer Zeile. – Python · [live](https://commandcenter.slxt.dev) |
 | 🌦️ | **[nimbus](https://github.com/slxt47/nimbus)** | Nimbus – Wetter jetzt, 24 Stunden und 14 Tage im slxt-Design (weather.slxt.org) – JavaScript · [live](https://weather.slxt.org) · [mehr](https://doc.slxt.dev/projekte/nimbus/) |
 | 🌌 | **[nexus](https://github.com/slxt47/nexus)** | Eigenes Microblogging: Posts, Hashtags, DMs, live per SSE, hell/dunkel – React · Express · PostgreSQL · [live](https://nexus.slxt.org) · [mehr](https://doc.slxt.dev/projekte/nexus/) |
 | 🍎 | **[port_apple](https://github.com/slxt47/port_apple)** | Mein Portfolio slxt.dev im Apple-Stil · [live](https://slxt.dev) |
@@ -28,7 +29,6 @@ im selben Design: Himmel-Verlauf, Glas, Violett. Hier liegt der Code, die Geschi
 | 🖥️ | **[LinuxCommandCenter](https://github.com/slxt47/LinuxCommandCenter)** | Server-Dashboard: Docker, VMs, Terminal, Rollen und Schutz-Paket (fail2ban, IDS) – Python |
 | 🌅 | **[zenit](https://github.com/slxt47/zenit)** | Zenit – Himmel je nach Tageszeit und Wetter, mit Uhr und Datum – JavaScript · [live](https://time.slxt.org) · [mehr](https://doc.slxt.dev/projekte/zenit/) |
 | ☁️ | **[nextcloud](https://github.com/slxt47/nextcloud)** | Selbst gehostete Nextcloud mit Datenbank, Redis, Cron und Collabora Online – Docker Compose |
-| 🛍️ | **[webshop](https://github.com/slxt47/webshop)** | Dienstleistungen buchen ohne Konto, Bezahlung in Krypto, PDF-Rechnungen – Express · PostgreSQL · [live](https://shop.slxt.org) · [mehr](https://doc.slxt.dev/projekte/webshop/) |
 <!-- PROJEKTE:END -->
 
 <sub>Wird täglich automatisch aus meinen öffentlichen Repos erzeugt – das zuletzt geänderte steht oben.</sub>
